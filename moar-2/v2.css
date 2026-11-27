@@ -1,0 +1,27 @@
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Cormorant+Garamond:wght@500&display=block');
+:root{--be:#F2ECE3;--sa:#E5D9C8;--co:#5B4636;--dp:#2B211A;--ol:#7F7B5E;--tx:#3A3029;--mu:#8B7F74;--ln:#E3D9CC;--w:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{word-break:keep-all;background:#fff;color:var(--tx);font-family:'Pretendard',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact;letter-spacing:-.01em}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.page{width:1440px;margin:0 auto;background:#fff;overflow:hidden}
+.mo{font-family:'Montserrat',sans-serif}
+.logo{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:38px;line-height:1;color:var(--dp)}
+header.gh{height:84px;display:flex;align-items:center;justify-content:space-between;padding:0 56px;background:#fff;border-bottom:1px solid var(--ln)}
+header nav{display:flex;gap:44px;font-size:16px;font-weight:600;color:var(--tx)}
+header nav .on{color:var(--co)}
+header .right{display:flex;gap:18px;align-items:center;font-size:15px;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:56px;padding:0 28px;border-radius:12px;font-size:16px;font-weight:600;gap:10px}
+.btn.co{background:var(--co);color:#fff}.btn.dp{background:var(--dp);color:#fff}
+.btn.ln{border:1.5px solid var(--co);color:var(--co)}.btn.wh{background:#fff;color:var(--dp)}
+.btn.sm{height:44px;padding:0 20px;font-size:14px;border-radius:10px}
+.tag{display:inline-flex;align-items:center;height:30px;padding:0 12px;border-radius:15px;background:var(--be);color:var(--co);font-size:13px;font-weight:600}
+.ey{font-family:'Montserrat';font-size:13px;font-weight:600;letter-spacing:.16em;color:var(--ol)}
+.h2{font-size:42px;font-weight:700;line-height:1.35;letter-spacing:-.03em;color:var(--dp)}
+.lead{font-size:18px;line-height:1.75;color:#5F544B}
+.sec{padding:120px 96px}
+.r{border-radius:20px;overflow:hidden}
+.ex{font-size:12px;color:var(--mu)}
+footer{background:var(--dp);color:#BFB2A5;padding:64px 96px;font-size:14px;line-height:1.9;display:flex;justify-content:space-between}
+footer .logo{color:#fff;font-size:42px;margin-bottom:18px}
+footer b{color:#fff;font-weight:600}

@@ -1,0 +1,9 @@
+.ptitle{position:relative;height:420px;color:#fff;display:flex;align-items:flex-end}
+.ptitle img{position:absolute;inset:0}
+.ptitle:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,22,16,.1),rgba(30,22,16,.55))}
+.ptitle .in{position:relative;z-index:2;padding:0 120px 64px}
+.ptitle .en{font-size:72px;font-style:italic;line-height:1}
+.ptitle p{margin-top:14px;font-size:17px;font-weight:300}
+.crumb{display:flex;gap:44px;justify-content:center;border-bottom:1px solid var(--ln);font-size:15px;height:68px;align-items:center;color:var(--mu)}
+.crumb .on{color:var(--dk);font-weight:500;border-bottom:2px solid var(--br);padding:22px 0}
+.pend{height:80px;background:linear-gradient(#fff,#F4EFE8)}

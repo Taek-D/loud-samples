@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500&display=block');
+:root{--es:#231B16;--br:#4A372B;--la:#E8DCCB;--cr:#F7F2EA;--gd:#B39A72;--tx:#2A211B;--mu:#8D7F72;--ln:#E2D7C8;--dl:rgba(232,220,203,.18)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{word-break:keep-all;background:#fff;color:var(--tx);font-family:'IBM Plex Sans KR',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.page{width:1440px;margin:0 auto;background:#fff;overflow:hidden}
+.os{font-family:'Oswald',sans-serif;text-transform:uppercase}
+.logo{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:38px;line-height:1}
+header.gh{height:88px;display:flex;align-items:center;justify-content:space-between;padding:0 64px;color:var(--la);background:var(--es)}
+header nav{display:flex;gap:48px;font-family:'Oswald';font-size:15px;letter-spacing:.12em;text-transform:uppercase}
+header nav .on{color:var(--gd)}
+.bk{display:inline-flex;align-items:center;height:46px;padding:0 24px;border:1px solid var(--gd);color:var(--la);font-family:'Oswald';letter-spacing:.12em;font-size:15px}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:58px;padding:0 32px;font-size:16px;font-weight:600;gap:12px}
+.btn.gd{background:var(--gd);color:var(--es)}.btn.la{background:var(--la);color:var(--es)}.btn.ol{border:1px solid currentColor}.btn.es{background:var(--es);color:var(--la)}
+.no{font-family:'Oswald';color:var(--gd);font-size:16px;letter-spacing:.1em}
+.h2{font-family:'Oswald';text-transform:uppercase;font-size:88px;font-weight:500;line-height:.95;letter-spacing:-.005em}
+.kh{font-size:22px;font-weight:600;margin-top:16px}
+.sec{padding:120px 64px}
+.dark{background:var(--es);color:var(--la)}
+.ex{font-size:12px;color:var(--mu)}
+footer{background:var(--es);color:#A89887;padding:64px;font-size:14px;line-height:1.9;display:flex;justify-content:space-between;border-top:1px solid var(--dl)}
+footer .logo{color:var(--la);font-size:42px;margin-bottom:16px}
+footer b{color:var(--la);font-weight:500}

@@ -1,0 +1,44 @@
+a{color:inherit;text-decoration:none}
+.mbtn,.mbar{display:none}
+@media (max-width:899px){
+html,body{overflow-x:hidden}
+.page{width:auto!important}
+body{padding-bottom:64px}
+header.gh nav, header.gh .right, header.gh .bk{display:none!important}
+header.gh{height:60px!important;padding:0 14px 0 20px!important;z-index:30}
+header.gh .logo{font-size:30px!important}
+.mbtn{display:block;width:44px;height:44px;background:none;border:0;position:relative;color:inherit;cursor:pointer}
+.mbtn i,.mbtn:before,.mbtn:after{content:"";position:absolute;left:11px;right:11px;height:1.5px;background:currentColor}
+.mbtn:before{top:15px}.mbtn i{top:21px}.mbtn:after{top:27px}
+header.gh.open nav{display:flex!important;flex-direction:column;position:absolute;top:60px;left:0;right:0;background:var(--mbg);color:var(--mfg);padding:18px 22px 22px;gap:16px;z-index:40;box-shadow:0 12px 24px rgba(0,0,0,.12);font-size:15px}
+.mbar{display:grid;grid-template-columns:1fr 1fr 1.3fr;position:fixed;left:0;right:0;bottom:0;height:60px;z-index:50;background:var(--barbg);border-top:1px solid rgba(0,0,0,.08);font-size:14px;font-weight:600}
+.mbar a{display:flex;align-items:center;justify-content:center;color:var(--barfg)}
+.mbar a.pri{background:var(--barpri);color:var(--barprifg)}
+}
+:root{--mbg:#231B16;--mfg:#E8DCCB;--barbg:#231B16;--barfg:#E8DCCB;--barpri:#B39A72;--barprifg:#231B16}
+@media (max-width:899px){
+header.gh{position:relative}
+.sec{padding:64px 20px}
+.h2{font-size:50px}
+.btn{height:50px;padding:0 20px;font-size:15px}
+.hero .big{font-size:64px;padding:0 20px}
+.hero .row{flex-direction:column;align-items:flex-start;gap:24px;padding:0 20px 56px}.hero .row p{font-size:16px}.hero .row p br{display:none}.hero .row>div{flex-wrap:wrap}
+.hero .pano{height:340px}.hero .pano .lb{right:0;left:0;padding:14px 20px 0;gap:12px;font-size:11px;justify-content:space-between}.hero .pano .lb b{font-size:24px}
+.hero .pano .ex{left:20px!important;top:-24px!important;font-size:10px}
+.tick{font-size:20px;padding:14px 0}
+.sec>div[style*="space-between"]{flex-direction:column;align-items:flex-start!important;gap:18px}
+.sec>div[style*="space-between"]>p{text-align:left!important;font-size:15.5px!important}
+.film{grid-template-columns:1fr 1fr;gap:10px;margin-top:32px}.film .f .ph{height:240px}.film .f .ph b{font-size:24px;left:12px;bottom:12px}.film .f p{font-size:14px}
+.vrow{margin-top:32px}.vrow>div{grid-template-columns:40px 1fr 30px;gap:10px}.vrow .th{grid-column:1/4;grid-row:2;height:96px}.vrow h4{font-size:18px}.vrow .ar{font-size:22px}
+.pkg{grid-template-columns:1fr;margin-top:32px}.pkg>div{border-right:0;border-bottom:1px solid var(--dl);padding:32px 22px}.pkg .t{font-size:44px}
+.tl{grid-template-columns:1fr 1fr;gap:0 16px;margin-top:32px}.tl div{padding:20px 0 4px}.tl b{font-size:44px}.tl p{font-size:14.5px}
+.rv{grid-template-columns:1fr;gap:32px}.rv .ph{height:320px}.rv q{font-size:19px}.rv div[style*="gap:10px"]{flex-wrap:wrap}
+.cta{height:auto}.cta .in{padding:80px 20px}.cta .h2{font-size:52px!important}.cta div[style*="gap:12px"]{flex-direction:column;align-items:stretch}.cta p{font-size:16px!important}
+footer{flex-direction:column;gap:20px;padding:44px 20px 56px}footer>div:last-child{text-align:left!important}
+.top{grid-template-columns:1fr}.top .l{padding:56px 20px}.top .big{font-size:72px}.top p{font-size:16px}.top .ph{height:360px}
+.chk{grid-template-columns:1fr;gap:28px}.chk li{grid-template-columns:50px 1fr 24px;font-size:16px;padding:18px 0}.chk li b{font-size:22px}
+.ptab span{font-size:26px;padding:0 20px 10px 0}.det{grid-template-columns:1fr;gap:32px}.det .ph{height:300px}.det .g{height:90px}.det p[style*="font-size:26px"]{font-size:19px!important}.det li{font-size:15px}.det div[style*="gap:10px"]{flex-wrap:wrap}
+.fl{gap:18px;font-size:20px;flex-wrap:wrap}.feat{grid-template-columns:1fr}.feat .ph{height:300px}.feat .tx{padding:32px 22px}.feat .tx h3{font-size:22px}
+.strip{grid-template-columns:repeat(3,1fr)}.strip div{height:120px}
+.wrap{grid-template-columns:1fr;gap:32px}.ch{padding:20px}.ch b{font-size:16px}.ch span{font-size:15px}.fm{padding:24px 18px}.fm .r2{grid-template-columns:1fr}.fm .sel{flex-wrap:wrap}.fm .sel span{flex:1 1 40%}table{font-size:12px}
+}

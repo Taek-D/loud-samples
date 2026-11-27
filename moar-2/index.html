@@ -1,0 +1,82 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>moar sample 2</title><link rel="stylesheet" href="v2.css"><style>
+.hero{display:grid;grid-template-columns:600px 1fr;height:860px;background:var(--be)}
+.hero .l{padding:110px 64px 0 96px}
+.hero h1{font-size:62px;font-weight:800;line-height:1.22;letter-spacing:-.04em;color:var(--dp);margin-top:22px}
+.hero h1 em{font-style:normal;color:var(--co)}
+.hero .lead{margin-top:24px;font-size:18px}
+.qb{margin-top:44px;background:#fff;border-radius:18px;padding:22px;box-shadow:0 18px 40px rgba(60,40,25,.1)}
+.qb .row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.qb .f{border:1px solid var(--ln);border-radius:10px;padding:10px 14px}
+.qb .f small{display:block;font-size:12px;color:var(--mu);font-weight:500}
+.qb .f b{font-size:15px;font-weight:600;color:var(--dp)}
+.qb .btn{width:100%;margin-top:12px}
+.hero .rt{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:14px;padding:40px 40px 40px 0}
+.hero .rt .a{grid-row:1/3}
+.stat{background:var(--dp);color:#fff;display:grid;grid-template-columns:repeat(3,1fr) 1.3fr;padding:44px 96px;align-items:center}
+.stat b{font-family:'Montserrat';font-size:44px;font-weight:600}
+.stat span{display:block;font-size:14px;color:#BFB2A5;margin-top:4px}
+.svc .g{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
+.svc .g>div{position:relative;height:420px;border-radius:20px;overflow:hidden;color:#fff}
+.svc .g>div:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(30,20,12,.78))}
+.svc .g .t{position:absolute;left:26px;right:26px;bottom:26px;z-index:2}
+.svc .g .t small{font-family:'Montserrat';font-size:12px;letter-spacing:.14em;opacity:.85}
+.svc .g .t h4{font-size:26px;font-weight:700;margin:6px 0 4px}
+.svc .g .t p{font-size:14px;opacity:.9}
+.svc .g .ar{position:absolute;right:22px;top:22px;z-index:2;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.9);color:var(--dp);display:flex;align-items:center;justify-content:center;font-weight:700}
+.pk{background:var(--be)}
+.pk .g{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
+.pk .c{background:#fff;border-radius:22px;overflow:hidden}
+.pk .c .ph{height:240px}
+.pk .c .b{padding:30px 30px 34px}
+.pk .c .nm{display:flex;justify-content:space-between;align-items:center}
+.pk .c .nm b{font-family:'Montserrat';font-size:26px;font-weight:700;letter-spacing:.02em;color:var(--dp)}
+.pk .c p.s{font-size:15px;color:var(--mu);margin:8px 0 20px}
+.pk .c ul{list-style:none;font-size:15px;line-height:2.05}
+.pk .c li:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--ol);margin:0 10px 3px 0}
+.pk .c.hl{background:var(--co);color:#fff}
+.pk .c.hl .nm b{color:#fff}.pk .c.hl p.s{color:#E5D9C8}.pk .c.hl li:before{background:#E5D9C8}
+.pk .c.hl .tag{background:rgba(255,255,255,.16);color:#fff}
+.vn{display:grid;grid-template-columns:380px 1fr;gap:56px}
+.vn .tabs{margin-top:36px;display:flex;flex-direction:column;gap:10px}
+.vn .tabs div{height:64px;border-radius:14px;border:1px solid var(--ln);display:flex;align-items:center;justify-content:space-between;padding:0 22px;font-size:18px;font-weight:600}
+.vn .tabs .on{background:var(--dp);color:#fff;border-color:var(--dp)}
+.vn .tabs div span{font-family:'Montserrat';font-size:13px;font-weight:500;opacity:.7}
+.vn .gr{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vn .gr>div{position:relative;height:300px;border-radius:18px;overflow:hidden}
+.vn .gr .cap{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.94);border-radius:10px;padding:10px 14px;font-size:14px;font-weight:600;color:var(--dp)}
+.vn .gr .cap small{display:block;font-weight:500;color:var(--mu);font-size:12px}
+.ck{display:grid;grid-template-columns:520px 1fr;gap:72px;align-items:center;background:#fff}
+.ck .ph{height:560px}
+.ck ul{list-style:none;margin-top:32px}
+.ck li{display:flex;gap:16px;align-items:center;padding:20px 0;border-bottom:1px solid var(--ln);font-size:19px;font-weight:500}
+.ck li i{flex:0 0 32px;height:32px;border-radius:50%;background:var(--be);color:var(--co);font-style:normal;font-family:'Montserrat';font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.fl .g{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:44px}
+.fl .g div{background:var(--be);border-radius:16px;padding:26px 22px;height:180px}
+.fl .g b{font-family:'Montserrat';font-size:15px;color:var(--ol);font-weight:700}
+.fl .g p{font-size:16px;font-weight:600;line-height:1.55;margin-top:14px;color:var(--dp)}
+.cta{margin:0 96px 120px;border-radius:28px;background:var(--co);color:#fff;display:grid;grid-template-columns:1fr 520px;overflow:hidden}
+.cta .l{padding:72px 64px}
+.cta h2{font-size:40px;font-weight:700;line-height:1.35}
+.cta .bt{display:flex;flex-direction:column;gap:12px;margin-top:36px;width:420px}
+.cta .bt .btn{justify-content:space-between}
+</style><link rel="stylesheet" href="m.css"><script>(function(){function f(){var w=innerWidth;document.documentElement.style.zoom=(w>=900&&w<1440)?(w/1440):''}f();addEventListener('resize',f)})()</script></head><body><div class="page">
+<header class="gh"><a class="logo" href="index.html">moar</a><nav><a href="about.html">모아르 소개</a><a href="service.html">서비스 · 패키지</a><a href="portfolio.html">장소별 사례</a><a href="reserve.html">예약 문의</a></nav><div class="right"><span class="mo" style="color:var(--co)">010-0000-0000(예시)</span><a href="reserve.html" class="btn co sm">빠른 상담</a></div><button class="mbtn" aria-label="menu"><i></i></button></header>
+<section class="hero"><div class="l"><span class="ey">MOAR · ON-SITE EVENT</span><h1>원하는 장소에서,<br><em>완벽한 이벤트</em>를.</h1><p class="lead">고객의 목적과 취향을 고려한 맞춤형 출장 이벤트.<br>날짜와 장소만 정하시면 나머지는 모아르가 준비합니다.</p>
+<div class="qb"><div class="row"><div class="f"><small>이벤트</small><b>프로포즈 ⌄</b></div><div class="f"><small>희망 날짜</small><b>날짜 선택</b></div><div class="f"><small>장소</small><b>호텔 · 숙소</b></div></div><a class="btn co" href="reserve.html">가능한 시간 문의하기 →</a></div></div>
+<div class="rt"><div class="a r"><img src="img/063.jpg"></div><div class="r"><img src="img/a03.png"></div><div class="r"><img src="img/030.jpeg"></div></div></section>
+<section class="stat"><div><b>5.0</b><span>리뷰 평점 / 5</span></div><div><b>1,000+</b><span>연간 이벤트 진행</span></div><div><b>6,000+</b><span>누적 고객 수</span></div><div style="font-size:15px;color:#E5D9C8;line-height:1.7">“덕분에 이벤트 완전 성공입니다!<br>여자친구가 엄청 감동하고 행복해했어요.”<span>정*민 고객님 · 수치는 기존 홈페이지 자료 기준</span></div></section>
+<section class="sec svc"><span class="ey">SERVICE</span><h2 class="h2" style="margin-top:14px">어떤 이벤트를 준비하시나요?</h2>
+<div class="g"><div><img src="img/047.jpeg"><span class="ar">→</span><div class="t"><small>PROPOSE</small><h4>프로포즈</h4><p>레터링 팻말 · LED 캔들 꽃길</p></div></div><div><img src="img/088.jpg"><span class="ar">→</span><div class="t"><small>ANNIVERSARY</small><h4>기념일</h4><p>깔끔하면서도 감성 있는 세팅</p></div></div><div><img src="img/058.jpg" style="object-position:25% 50%"><span class="ar">→</span><div class="t"><small>BIRTHDAY</small><h4>생일</h4><p>원하시는 문구와 컬러로</p></div></div><div><img src="img/104.jpg"><span class="ar">→</span><div class="t"><small>PARTY</small><h4>브라이덜 샤워 · 파티</h4><p>함께하는 소규모 파티</p></div></div></div></section>
+<section class="sec pk"><div style="display:flex;justify-content:space-between;align-items:flex-end"><div><span class="ey">PACKAGE</span><h2 class="h2" style="margin-top:14px">한눈에 비교하는 3가지 패키지</h2></div><a class="btn ln sm" href="service.html">패키지 자세히 보기 →</a></div>
+<div class="g">
+<div class="c"><div class="ph"><img src="img/080.jpeg"></div><div class="b"><div class="nm"><b>BASIC</b><span class="tag">컬러 택 1</span></div><p class="s">심플하며 깔끔한 무드의 이벤트 세팅</p><ul><li>실크플라워(조화) 센터피스 4p</li><li>미니 화병 4p</li><li>풍선다발 스탠드</li><li>레터링 팻말 · 사진액자 4p</li><li>LED 캔들, 꽃잎 데코</li></ul></div></div>
+<div class="c hl"><div class="ph"><img src="img/043.jpeg"></div><div class="b"><div class="nm"><b>PREMIUM</b><span class="tag">컬러 택 2</span></div><p class="s">풍성함이 매력적인 이벤트 세팅</p><ul><li>고급 실크플라워(조화) 센터피스 8p</li><li>미니 화병 4p + 대형 화병 1p</li><li>풍선다발 스탠드 & 헬륨 풍선(대형)</li><li>레터링 팻말 · 사진액자 6p</li><li>LED 캔들 꽃길 & 침대풍선</li></ul></div></div>
+<div class="c"><div class="ph"><img src="img/053.jpg"></div><div class="b"><div class="nm"><b>SPECIAL</b><span class="tag">컬러 택 3</span></div><p class="s">추가 옵션이 모두 포함된 스페셜 패키지</p><ul><li>고급 실크플라워(조화) 센터피스 12p</li><li>미니 화병 6p + 대형 화병 2p</li><li>풍선다발 스탠드 & 헬륨 풍선(특대형)</li><li>사진액자 10p & 영상편지 제작 서비스</li><li>LED 캔들 꽃길 & 침대풍선</li></ul></div></div></div></section>
+<section class="sec"><div class="vn"><div><span class="ey">PORTFOLIO</span><h2 class="h2" style="margin-top:14px">장소별<br>이벤트 사례</h2><p class="lead" style="margin-top:16px">진행하실 곳과 비슷한 공간의<br>세팅을 먼저 확인해 보세요.</p>
+<div class="tabs"><div class="on">오션뷰 호텔 <span>OCEAN</span></div><div>시티뷰 레지던스 <span>CITY</span></div><div>야경 객실 <span>NIGHT</span></div><div>스튜디오 · 파티 <span>STUDIO</span></div></div><p class="ex" style="margin-top:14px">* 장소 분류와 사례 제목은 예시입니다.</p></div>
+<div class="gr"><div><img src="img/082.jpg"><div class="cap">핑크 & 화이트 프로포즈<small>오션뷰 호텔 · PREMIUM</small></div></div><div><img src="img/051.jpg"><div class="cap">옐로 벌룬 프로포즈<small>오션뷰 호텔 · SPECIAL</small></div></div><div><img src="img/044.jpeg"><div class="cap">골드 벌룬 기념일<small>오션뷰 호텔 · BASIC</small></div></div><div><img src="img/092.jpg"><div class="cap">화이트 & 옐로 프로포즈<small>오션뷰 호텔 · PREMIUM</small></div></div></div></div></section>
+<section class="sec ck" style="padding-top:0"><div class="ph r"><img src="img/036.jpeg"></div><div><span class="ey">CHECK LIST</span><h2 class="h2" style="margin-top:14px">이런 분들께 추천드립니다</h2><ul><li><i>01</i>결혼 일정이 임박하신 예신, 예랑님</li><li><i>02</i>손재주가 부족해 준비를 고민하시는 분</li><li><i>03</i>여행에서 프로포즈를 준비하시려는 분</li><li><i>04</i>완벽한 프로포즈 세팅을 원하시는 분</li><li><i>05</i>성공률 up! 감동 이벤트를 원하시는 분</li></ul></div></section>
+<section class="sec fl" style="padding-top:0"><span class="ey">PROCESS</span><h2 class="h2" style="margin-top:14px">예약 진행 절차</h2><div class="g"><div><b>STEP 01</b><p>카카오톡 채널, 전화·문자, 인스타그램 중 선택</p></div><div><b>STEP 02</b><p>원하시는 날짜와 장소로 문의</p></div><div><b>STEP 03</b><p>해당 날짜에 가능한 시간 안내</p></div><div><b>STEP 04</b><p>1:1 맞춤 상담으로 패키지 선택</p></div><div><b>STEP 05</b><p>필요한 정보와 진행 과정 안내</p></div><div style="background:var(--dp)"><b style="color:#E5D9C8">STEP 06</b><p style="color:#fff">예약금 결제 후 예약 완료</p></div></div></section>
+<section class="cta"><div class="l"><span class="ey" style="color:#E5D9C8">CONTACT</span><h2 style="margin-top:14px">가장 빠른 상담,<br>지금 바로 문의하세요</h2><div class="bt"><span class="btn wh">전화 상담 <span class="mo">010-0000-0000(예시)</span></span><span class="btn" style="background:rgba(255,255,255,.14)">카카오톡 채널 <span>모아르 moar</span></span><span class="btn" style="background:rgba(255,255,255,.14)">인스타그램 DM <span class="mo">@moar_example(예시)</span></span></div></div><div><img src="img/070.jpeg"></div></section>
+<footer><div><div class="logo">moar</div>상호 모아르 · 대표 홍길동(예시) · 사업자등록번호 000-00-00000(예시)<br>OO시 OO구 OO로 00, 0층(예시) · example@example.com(예시)</div><div style="text-align:right;align-self:flex-end"><b>Instagram</b> @moar_example(예시) · <b>Blog</b> moar_blog(예시)<br>© moar. All Rights Reserved.</div></footer>
+</div><nav class="mbar"><a href="reserve.html">전화</a><a href="reserve.html">카카오톡</a><a href="reserve.html" class="pri">예약 · 상담</a></nav><div class="lsn" style="background:#2B211A;color:#A3968A;font:400 12px/1.6 -apple-system,'Segoe UI','Noto Sans KR',sans-serif;text-align:center;padding:14px 20px;letter-spacing:0;text-transform:none">라우드소싱 공모 참여용 시안 샘플입니다. 실제 서비스가 아니며, 사진·로고 저작권은 의뢰자에게 있습니다.</div><script>document.querySelectorAll('.mbtn').forEach(function(b){b.addEventListener('click',function(){b.closest('header').classList.toggle('open')})})</script></body></html>

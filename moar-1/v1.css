@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+KR:wght@400;500;600&family=Noto+Sans+KR:wght@300;400;500;700&display=block');
+:root{--w:#FFFFFF;--iv:#FAF7F2;--be:#EFE7DC;--be2:#E2D6C6;--br:#7A5E49;--dk:#2E2620;--mu:#8C7E72;--ln:#E4DBD0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{word-break:keep-all;background:#fff;color:var(--dk);font-family:'Noto Sans KR',sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.page{width:1440px;margin:0 auto;background:#fff;overflow:hidden}
+.en{font-family:'Cormorant Garamond',serif}
+.sr{font-family:'Noto Serif KR',serif}
+.logo{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:40px;letter-spacing:.02em;line-height:1}
+header.gh{position:absolute;top:0;left:0;right:0;height:96px;display:flex;align-items:center;justify-content:space-between;padding:0 64px;color:#fff;z-index:5}
+header.gh.solid{position:relative;color:var(--dk);border-bottom:1px solid var(--ln);background:#fff}
+header nav{display:flex;gap:40px;font-size:13px;letter-spacing:.18em;font-weight:500}
+header .right{display:flex;gap:28px;align-items:center;font-size:13px;letter-spacing:.18em}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 30px;font-size:15px;font-weight:500;letter-spacing:.04em;border:1px solid currentColor}
+.btn.fill{background:var(--br);border-color:var(--br);color:#fff}
+.btn.white{background:#fff;color:var(--dk);border-color:#fff}
+.btn.sm{height:40px;padding:0 20px;font-size:13px}
+.eyebrow{font-size:12px;letter-spacing:.32em;color:var(--br);font-weight:500}
+.h2{font-family:'Noto Serif KR',serif;font-weight:500;font-size:40px;line-height:1.4;letter-spacing:-.01em}
+.lead{font-size:17px;line-height:1.85;color:#54483F;font-weight:300}
+.sec{padding:140px 120px}
+.center{text-align:center}
+.thin{height:1px;background:var(--ln)}
+.ex{font-size:11px;color:var(--mu);letter-spacing:.02em}
+footer{background:var(--dk);color:#CFC4B8;padding:72px 120px 56px;font-size:13px;line-height:2}
+footer .logo{color:#fff;font-size:44px;margin-bottom:24px}
+footer .row{display:flex;justify-content:space-between;align-items:flex-end}
+footer b{color:#fff;font-weight:500}
+@page{margin:0}
