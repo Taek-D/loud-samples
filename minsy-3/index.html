@@ -1,0 +1,184 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>MINSY sample 3</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--bg:#FBFAF7;--ink:#24231F;--mute:#7A766E;--mint:#DCEDEA;--rose:#F3E1E2;--or:#FF7930;--flu:#5E9A93;--nha:#9A4750;--sand:#F1ECE4}
+body{width:1440px;background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',sans-serif}
+img{display:block}.ser{font-family:Fraunces,serif;font-weight:400}
+.pill{display:inline-flex;align-items:center;gap:10px;height:52px;padding:0 26px;border-radius:999px;font:700 15px 'Plus Jakarta Sans';white-space:nowrap}
+.pill.dk{background:var(--ink);color:#fff}.pill.lt{background:#fff;border:1px solid #E3DED5}
+.lab{font:700 12px 'Plus Jakarta Sans';letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+nav{height:88px;margin:20px 40px 0;border-radius:999px;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 40px;box-shadow:0 6px 24px rgba(0,0,0,.04)}
+nav ul{display:flex;gap:36px;list-style:none;font:600 14px 'Plus Jakarta Sans'}
+.hero{position:relative;height:880px;text-align:center;overflow:hidden}
+.hero .ring{position:absolute;left:50%;top:70px;width:700px;height:700px;margin-left:-350px;border-radius:50%;background:radial-gradient(circle at 50% 50%,#FFE7D8 0 58%,transparent 58.3%)}
+.hero .ring2{position:absolute;left:50%;top:150px;width:540px;height:540px;margin-left:-270px;border-radius:50%;border:1.5px dashed #F2B48C}
+.hero .wm{position:absolute;left:50%;top:330px;width:620px;transform:translateX(-50%)}
+.hero .t1{position:absolute;left:0;right:0;top:150px;font-size:30px}
+.hero .t2{position:absolute;left:0;right:0;top:500px;font-size:30px;font-style:italic;color:var(--or)}
+.hero .row{position:absolute;left:0;right:0;top:640px;display:flex;justify-content:center;gap:12px}
+.chip{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 20px;border-radius:999px;background:#fff;border:1px solid #E8E3DA;font:600 14px 'Plus Jakarta Sans'}
+.chip i{width:10px;height:10px;border-radius:50%}
+.chip.off{color:#ADA79D}
+.hero .cta{position:absolute;left:0;right:0;top:740px;display:flex;justify-content:center;gap:12px}
+.sec{padding:130px 100px}
+.h2{font-size:76px;line-height:1.02;letter-spacing:-.01em}
+.h2 em{color:var(--or)}
+.center{text-align:center}
+.panel{border-radius:40px;background:var(--sand);position:relative;overflow:hidden}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:60px}
+.feature .panel{height:620px}
+.feature .panel img{position:absolute}
+.cap{position:absolute;left:28px;bottom:24px;font:600 12px 'Plus Jakarta Sans';color:var(--mute);background:#fff;border-radius:999px;padding:8px 14px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:60px}
+.card{border-radius:32px;background:#fff;border:1px solid #EEE9E1;padding:40px 36px}
+.card b{display:block;font:700 24px 'Plus Jakarta Sans';margin-top:24px}.card p{color:var(--mute);margin-top:6px;font-size:15px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:60px}
+.duo .p{border-radius:40px;padding:50px;position:relative;overflow:hidden;height:760px}
+.duo .p img{height:420px;margin:0 auto;border-radius:24px}
+.duo h3{font-size:44px;margin-top:40px}
+.duo p{color:#4a4741;margin:12px 0 28px;font-size:16px;line-height:1.6}
+.tabs{display:inline-flex;gap:6px;background:#fff;border:1px solid #EEE9E1;border-radius:999px;padding:6px;margin-top:34px}
+.tabs span{padding:12px 22px;border-radius:999px;font:700 13px 'Plus Jakarta Sans'}
+.tabs .on{background:var(--ink);color:#fff}.tabs .off{color:#ADA79D}
+.ingr{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:40px}
+.ingr div{border-radius:24px;background:#fff;border:1px solid #EEE9E1;padding:24px}
+.ingr b{font-size:15px}.ingr span{display:block;font-size:13px;line-height:1.55;color:var(--mute);margin-top:8px}
+.italy{border-radius:48px;margin:0 40px;background:var(--mint);padding:110px 100px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.italy .big{font-size:150px;line-height:.9}
+.italy ul{list-style:none;display:grid;gap:14px}
+.italy li{background:#fff;border-radius:24px;padding:24px 28px;font:600 18px/1.5 'Plus Jakarta Sans'}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:60px}
+.steps div{border-radius:28px;background:#fff;border:1px solid #EEE9E1;padding:30px 26px 34px}
+.steps .n{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--or);color:#fff;font:800 20px 'Plus Jakarta Sans'}
+.steps p{margin-top:22px;font:600 16px/1.5 'Plus Jakarta Sans'}
+.final{margin:40px 40px 0;border-radius:48px;background:var(--ink);color:#fff;text-align:center;padding:120px 80px}
+.final h2{font-size:92px;line-height:1}
+footer{padding:50px 100px;display:flex;justify-content:space-between;align-items:center;color:var(--mute);font-size:14px}
+
+body{margin:0 auto}
+@media (max-width:899px){body{width:auto!important;overflow-x:hidden}img{max-width:100%}}
+@media (max-width:899px){
+nav{height:62px;margin:12px 12px 0;padding:0 14px 0 20px}nav ul{display:none}nav img{height:20px!important}nav .pill{height:38px!important;padding:0 16px;font-size:13px}
+.pill{height:46px;padding:0 20px;font-size:14px}
+.hero{height:650px}
+.hero .ring{width:380px;height:380px;margin-left:-190px;top:60px}
+.hero .ring2{width:300px;height:300px;margin-left:-150px;top:100px}
+.hero .t1{top:110px;font-size:20px}
+.hero .wm{top:215px;width:300px}
+.hero .t2{top:330px;font-size:20px}
+.hero .row{top:415px;flex-wrap:wrap;gap:8px;padding:0 16px}
+.chip{height:36px;padding:0 14px;font-size:12px}
+.hero .cta{top:565px}
+.sec{padding:80px 20px}
+.h2{font-size:42px}
+.feature{grid-template-columns:1fr;margin-top:36px}
+.feature .panel{height:420px;border-radius:28px}
+.feature .panel:nth-child(1) img{width:320px!important;top:40px!important}
+.feature .panel:nth-child(2) img{height:500px!important}
+.three{grid-template-columns:1fr;margin-top:36px}
+.card svg{width:100%;height:auto}
+.duo{grid-template-columns:1fr;margin-top:36px}
+.duo .p{height:auto;padding:30px 24px 34px;border-radius:28px}
+.duo .p img{height:260px}
+.duo h3{font-size:34px;margin-top:26px}
+.tabs{flex-wrap:wrap;justify-content:center;border-radius:24px}
+.ingr{grid-template-columns:1fr;gap:10px}
+.italy{margin:0 12px;padding:60px 22px;grid-template-columns:1fr;gap:30px;border-radius:32px}
+.italy .big{font-size:84px}
+.italy li{font-size:16px;padding:20px 22px}
+.steps{grid-template-columns:1fr;gap:10px;margin-top:36px}
+.steps div{display:flex;gap:16px;align-items:center;padding:20px}
+.steps p{margin-top:0}
+.steps .n{flex:none}
+.final{margin:30px 12px 0;padding:70px 22px;border-radius:32px}
+.final h2{font-size:48px}
+.final div[style*="display:flex"]{flex-direction:column;align-items:center}
+.final .pill{height:auto;min-height:48px;padding:12px 20px;white-space:normal}
+footer{flex-direction:column;gap:14px;padding:36px 20px;text-align:center}
+}
+</style><script>(function(){function f(){var w=innerWidth;document.documentElement.style.zoom=(w>=900&&w<1440)?(w/1440):''}f();addEventListener('resize',f)})()</script></head><body>
+<nav><img src="img/wordmark.svg" style="height:28px"><ul><li>Products</li><li>Why MINSY</li><li>Our Story</li><li>Floss Guide</li></ul><span class="pill dk" style="height:44px">Shop on Amazon</span></nav>
+
+<section class="hero">
+ <div class="ring"></div><div class="ring2"></div>
+ <div class="t1 ser">Dental-Hygienist-Designed.</div>
+ <img class="wm" src="img/wordmark.svg">
+ <div class="t2 ser">Inspired by Clinical Practice.</div>
+ <div class="row">
+  <span class="chip">MINSY Expanding Floss</span>
+  <span class="chip"><i style="background:#9CC9C4"></i>Fluoride</span>
+  <span class="chip"><i style="background:#B95D64"></i>Nano-Hydroxyapatite</span>
+  <span class="chip off">Floss Pick · COMING SOON</span>
+ </div>
+ <div class="cta"><span class="pill dk">Shop on Amazon</span><span class="pill lt">Our Story</span></div>
+</section>
+
+<section class="sec center" style="padding-top:60px">
+ <div class="lab">MINSY Expanding Floss</div>
+ <h2 class="h2 ser" style="margin-top:20px">Made to Expand with <em>Friction.</em></h2>
+ <div class="feature" style="text-align:left">
+  <div class="panel" style="background:#FFF1E8"><img src="img/containers.png" style="left:50%;top:50px;width:520px;transform:translateX(-50%)"><span class="cap">Actual MINSY Floss · photo</span></div>
+  <div class="panel" style="background:var(--mint)"><img src="img/afteruse.png" style="left:50%;top:-20px;height:700px;transform:translateX(-50%) rotate(12deg)"><span class="cap">Actual floss, used section</span></div>
+ </div>
+</section>
+
+<section class="sec center" style="padding-top:40px">
+ <div class="lab">Expands with Friction</div>
+ <h2 class="h2 ser" style="margin-top:20px">One strand. Hundreds of <em>filaments.</em></h2>
+ <p style="margin:24px auto 0;max-width:560px;font-size:19px;line-height:1.6;color:#4a4741">Multiple polyester filaments, twisted together, open as they pass between teeth.</p>
+ <div class="three" style="text-align:left">
+  <div class="card"><svg width="300" height="90" viewBox="0 0 380 110"><g fill="none" stroke-width="7" stroke-linecap="round"><path d="M10 55 C60 25 90 85 140 55 S220 25 270 55 S340 85 370 55" stroke="#FF7930"/><path d="M10 55 C60 85 90 25 140 55 S220 85 270 55 S340 25 370 55" stroke="#D8D2C8"/></g></svg><b>Twisted &amp; Compact</b><p>At Rest</p></div>
+  <div class="card"><svg width="300" height="90" viewBox="0 0 380 110"><g fill="none" stroke-width="3" stroke-linecap="round"><path d="M10 55 H150 C190 10 230 10 270 55 H370" stroke="#FF7930"/><path d="M10 55 H150 C190 35 230 35 270 55 H370" stroke="#D8D2C8"/><path d="M10 55 H370" stroke="#FF7930"/><path d="M10 55 H150 C190 78 230 78 270 55 H370" stroke="#D8D2C8"/><path d="M10 55 H150 C190 100 230 100 270 55 H370" stroke="#FF7930"/></g></svg><b>Opens Between Teeth</b><p>In Use</p></div>
+  <div class="card"><svg width="300" height="90" viewBox="0 0 380 110"><path d="M10 55 H370" stroke="#FF7930" stroke-width="9" stroke-linecap="round"/></svg><b>Gathers Back</b><p>Under Tension</p></div>
+ </div>
+ <p style="margin-top:16px;font-size:12px;color:#A39E95">Illustration enlarged for detail. Filament count not actual.</p>
+</section>
+
+<section class="sec center" style="padding-top:40px">
+ <div class="lab">Choose your formula</div>
+ <h2 class="h2 ser" style="margin-top:20px">Same expanding floss.<br><em>Two ingredient options.</em></h2>
+ <div class="tabs"><span class="on">Expanding Floss</span><span class="off">Floss Pick · Coming Soon</span></div>
+ <div class="duo">
+  <div class="p" style="background:var(--mint)"><img src="img/box_flu.jpg"><h3 class="ser">Fluoride</h3><p>Formulated with Sodium Fluoride and Sodium Monofluorophosphate</p><span class="pill" style="background:var(--flu);color:#fff">Shop on Amazon</span></div>
+  <div class="p" style="background:var(--rose)"><img src="img/box_nha.jpg"><h3 class="ser">Nano-Hydroxyapatite</h3><p>Formulated with Nano-Hydroxyapatite</p><span class="pill" style="background:var(--nha);color:#fff">Shop on Amazon</span></div>
+ </div>
+ <div style="margin-top:50px;text-align:left"><span class="lab" style="color:var(--ink)">Ingredients include:</span>
+ <div class="ingr">
+  <div><b>Microcrystalline Wax</b><span>Helps support smooth glide between teeth.</span></div>
+  <div><b>Xylitol</b><span>Adds a clean, lightly sweet finish to the flossing experience.</span></div>
+  <div><b>Baking Soda</b><span>A familiar oral-care ingredient included in the floss coating.</span></div>
+  <div><b>Sucralose</b></div>
+  <div><b>Mint + Watermelon Flavor</b><span>A fresh flavor designed to make daily flossing more enjoyable.</span></div>
+ </div></div>
+</section>
+
+<section class="italy">
+ <div class="big ser">Made in <em style="color:var(--or)">Italy.</em></div>
+ <ul>
+  <li>Produced by a specialist Italian manufacturer.</li>
+  <li>Polyester multifilament. Not nylon, not PTFE.</li>
+  <li>Test and certification documents available on request.</li>
+ </ul>
+</section>
+
+<section class="sec center">
+ <h2 class="h2 ser">How to <em>Floss</em></h2>
+ <div class="steps" style="text-align:left">
+  <div><span class="n">1</span><p>Use approximately 16-18 in / 40-45 cm of floss.</p></div>
+  <div><span class="n">2</span><p>Gently guide the floss between teeth.</p></div>
+  <div><span class="n">3</span><p>Curve the floss into a C-shape around each tooth.</p></div>
+  <div><span class="n">4</span><p>Gently clean beneath the gumline.</p></div>
+  <div><span class="n">5</span><p>Use a fresh section of floss for each tooth.</p></div>
+ </div>
+ <div style="margin-top:36px"><span class="pill lt">Floss Guide</span></div>
+</section>
+
+<section class="final">
+ <div class="lab" style="color:#B8B3AA">MINSY Expanding Floss</div>
+ <h2 class="ser" style="margin-top:22px">Made to Expand with <em style="color:var(--or)">Friction.</em></h2>
+ <div style="display:flex;justify-content:center;gap:12px;margin-top:44px"><span class="pill" style="background:#9CC9C4;color:#24231F">Fluoride — Shop on Amazon</span><span class="pill" style="background:#B95D64;color:#fff">Nano-Hydroxyapatite — Shop on Amazon</span></div>
+</section>
+<footer><img src="img/wordmark.svg" style="height:22px"><span>Products · Why MINSY · Our Story · Floss Guide</span><span>byminsy.com</span></footer>
+<div class="lsn" style="background:#F1ECE4;color:#7A766E;font:400 12px/1.6 -apple-system,'Segoe UI','Noto Sans KR',sans-serif;text-align:center;padding:14px 20px;letter-spacing:0;text-transform:none">라우드소싱 공모 참여용 시안 샘플입니다. 실제 서비스가 아니며, 사진·로고 저작권은 의뢰자에게 있습니다.</div>
+</body></html>

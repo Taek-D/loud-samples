@@ -1,0 +1,317 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>MINSY sample 1</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--bg:#EEEBE6;--ink:#1D1C1A;--mute:#6E6A63;--line:#D6D1C9;--or:#FF7930;--flu:#9CC9C4;--nha:#B95D64;--fluD:#5E9A93;--nhaD:#9A4750}
+body{width:1440px;background:var(--bg);color:var(--ink);font-family:Manrope,sans-serif}
+img{display:block}
+.serif{font-family:'Instrument Serif',serif;font-weight:400}
+.wrap{padding:0 80px}
+.eye{font:700 13px Manrope;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 28px;border-radius:40px;font:700 15px Manrope;letter-spacing:.02em}
+.btn.dark{background:var(--ink);color:#fff}.btn.line{border:1.5px solid var(--ink);color:var(--ink)}
+.arrow{display:inline-block;width:18px;height:10px;position:relative}.arrow:before{content:"";position:absolute;left:0;right:2px;top:4px;height:1.6px;background:currentColor}.arrow:after{content:"";position:absolute;right:0;top:1px;width:7px;height:7px;border-top:1.6px solid currentColor;border-right:1.6px solid currentColor;transform:rotate(45deg)}
+.note{font:500 12px Manrope;color:#9A958C;letter-spacing:.02em}
+/* nav */
+nav{height:92px;display:flex;align-items:center;justify-content:space-between;padding:0 80px;border-bottom:1px solid var(--line)}
+nav ul{display:flex;gap:44px;list-style:none;font:700 13px Manrope;letter-spacing:.16em}
+/* hero */
+.hero{position:relative;height:820px;overflow:hidden}
+.hero .txt{position:absolute;left:80px;top:96px;width:720px;z-index:3}
+.hero h1{font-size:132px;line-height:.92;letter-spacing:-.02em;margin-top:26px}
+.hero h1 em{color:var(--or)}
+.hero .sub{margin-top:34px;font:500 20px/1.6 Manrope;color:var(--ink)}
+.hero .sub span{display:block}
+.hero .cta{display:flex;gap:14px;margin-top:44px}
+.hero .prod{position:absolute;right:70px;top:150px;width:600px;z-index:2}
+.hero .strand{position:absolute;left:-60px;top:540px;width:1620px;transform:rotate(-4deg);z-index:1;opacity:.98}
+.hero .tag{position:absolute;z-index:4;font:600 12px Manrope;letter-spacing:.08em;background:rgba(255,255,255,.7);padding:8px 14px;border-radius:30px}
+/* ticker */
+.tick{border-top:1px solid var(--line);border-bottom:1px solid var(--line);height:74px;display:flex;align-items:center;gap:46px;padding:0 80px;white-space:nowrap;overflow:hidden;font-size:30px}
+.tick i{width:8px;height:8px;border-radius:50%;background:var(--or);flex:none}
+/* section base */
+.sec{padding:150px 80px}
+.h2{font-size:92px;line-height:.95;letter-spacing:-.015em}
+.lead{font:500 20px/1.65 Manrope;color:var(--ink);max-width:520px}
+/* expand */
+.expand{display:grid;grid-template-columns:560px 1fr;gap:80px;align-items:center}
+.expand .vis{position:relative;height:760px}
+.expand .vis img.a{position:absolute;right:120px;top:0;height:760px}
+.expand .vis img.b{position:absolute;left:-40px;top:250px;width:520px;transform:rotate(-12deg)}
+.cap{position:absolute;font:600 12px Manrope;letter-spacing:.06em;color:var(--mute);display:flex;align-items:center;gap:10px}
+.cap:before{content:"";width:34px;height:1px;background:var(--mute)}
+/* states */
+.states{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);margin-top:70px}
+.st{padding:40px 36px 46px;border-right:1px solid var(--line)}.st:last-child{border-right:0}
+.st .n{font:700 13px Manrope;letter-spacing:.2em;color:var(--mute)}
+.st svg{display:block;margin:34px 0 30px}
+.st b{display:block;font-size:46px;line-height:1}
+.st p{font:600 15px Manrope;margin-top:12px;color:var(--mute)}
+/* formula */
+.form{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:70px}
+.card{border-radius:28px;overflow:hidden;background:#F6F4F0;position:relative}
+.card .img{height:560px;background:#EFECE7;display:grid;place-items:center;border-bottom:1px solid var(--line)}
+.card .img img{height:540px;-webkit-mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent),linear-gradient(to bottom,transparent,#000 6%,#000 94%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 10%,#000 90%,transparent),linear-gradient(to bottom,transparent,#000 6%,#000 94%,transparent);mask-composite:intersect}
+.card .body{padding:38px 44px 44px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:end}
+.card .dot{width:14px;height:14px;border-radius:50%;display:inline-block;margin-right:10px;vertical-align:middle}
+.card h3{font-size:40px;white-space:nowrap;line-height:1}
+.card p{font:500 16px/1.6 Manrope;color:var(--mute);margin-top:12px;max-width:420px}
+.ingr{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:46px;border-top:1px solid var(--line)}
+.ingr div{padding:26px 22px 0 0}
+.ingr b{display:block;font:700 15px Manrope}
+.ingr span{display:block;font:500 14px/1.55 Manrope;color:var(--mute);margin-top:8px}
+/* close */
+.close{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:70px}
+.ph{border-radius:28px;background:#E4E0D9;position:relative;overflow:hidden;height:780px}
+.ph .lab{position:absolute;left:30px;bottom:28px;font:700 12px Manrope;letter-spacing:.14em}
+/* italy */
+.italy{position:relative;overflow:hidden;padding:170px 80px 200px;border-top:1px solid var(--line)}
+.italy .big{font-size:220px;line-height:.85;letter-spacing:-.03em}
+.italy ul{list-style:none;margin-top:60px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.italy li{padding:28px 30px 0 0;font:600 19px/1.5 Manrope}
+.italy li small{display:block;font:700 12px Manrope;letter-spacing:.2em;color:var(--mute);margin-bottom:10px}
+.italy .strand{position:absolute;right:-120px;top:60px;width:900px;transform:rotate(12deg)}
+/* how */
+.how{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:70px;border-top:1px solid var(--ink)}
+.how div{padding:30px 26px 0 0}
+.how .n{font-size:84px;line-height:1;color:var(--or)}
+.how p{font:600 17px/1.5 Manrope;margin-top:18px}
+/* final */
+.final{margin:0 80px 120px;border-radius:36px;background:var(--ink);color:#fff;padding:110px 90px;position:relative;overflow:hidden}
+.final h2{font-size:104px;line-height:.92}
+.final .row{display:flex;gap:14px;margin-top:46px}
+.final .btn{height:60px}
+.final .strand{position:absolute;right:-80px;bottom:-40px;width:760px;transform:rotate(-18deg);opacity:.95}
+footer{border-top:1px solid var(--line);padding:56px 80px 64px;display:flex;justify-content:space-between;align-items:center}
+footer ul{display:flex;gap:36px;list-style:none;font:700 12px Manrope;letter-spacing:.16em;color:var(--mute)}
+
+/* v2 brand hero */
+.bh{position:relative;height:900px;overflow:hidden;border-bottom:1px solid var(--line)}
+.bh .q{position:absolute;z-index:0;right:-1px;bottom:-1px;width:440px;height:440px;background:var(--or);border-top-left-radius:100%}
+.bh .cap2{position:absolute;top:70px;font-size:34px;line-height:1.1}
+.bh .wm{position:absolute;z-index:2;left:80px;top:215px;width:960px}
+.bh .rule{position:absolute;left:80px;right:80px;top:560px;height:1px;background:var(--ink);opacity:.35;z-index:1}
+.bh .row{position:absolute;z-index:2;left:80px;top:592px;display:flex;gap:60px;align-items:flex-start}
+.bh .row .k{font:700 12px Manrope;letter-spacing:.2em;color:var(--mute)}
+.bh .row .v{font-size:30px;margin-top:10px;line-height:1.15}
+.bh .row .soon{display:inline-block;margin-left:10px;font:700 11px Manrope;letter-spacing:.14em;color:var(--mute);border:1px solid var(--line);border-radius:20px;padding:4px 10px;vertical-align:middle}
+.bh .cta2{position:absolute;z-index:2;left:80px;top:752px;display:flex;gap:14px}
+.bh .msym{position:absolute;z-index:1;right:96px;bottom:96px;width:110px}
+.ptabs{display:flex;gap:10px;margin-top:40px}
+.ptabs span{font:700 13px Manrope;letter-spacing:.12em;padding:12px 20px;border-radius:30px;border:1.5px solid var(--ink)}
+.ptabs span.on{background:var(--ink);color:#fff}
+.ptabs span.off{border-color:var(--line);color:#A9A39A}
+.prodintro{position:relative;height:860px;overflow:hidden}
+
+body{margin:0 auto}
+@media (max-width:899px){body{width:auto!important;overflow-x:hidden}img{max-width:100%}}
+@media (max-width:899px){
+nav{height:64px;padding:0 20px}nav ul{display:none}nav img{height:22px!important}nav .btn{height:38px!important;padding:0 14px!important;font-size:13px}
+.btn{height:48px;padding:0 20px;font-size:14px}
+.bh{height:auto;padding:36px 22px 210px}
+.bh .cap2{position:static;display:block;font-size:22px;text-align:left!important}
+.bh .cap2+.cap2{margin-top:6px}
+.bh .wm{position:static;width:100%;margin:40px 0 34px}
+.bh .rule{position:static;height:1px;margin:0 0 24px}
+.bh .row{position:static;flex-direction:column;gap:14px}
+.bh .row .v{font-size:24px!important;margin-top:4px!important}
+.bh .row>div:not(:first-child) .k{display:none}
+.bh .cta2{position:static;margin-top:30px;flex-wrap:wrap}
+.bh .q{width:180px;height:180px}
+.bh .msym{width:54px;right:30px;bottom:30px}
+.prodintro{height:auto;padding-bottom:40px}
+.hero .txt{position:static;width:auto;padding:60px 22px 0}
+.hero h1{font-size:58px}
+.hero .cta{flex-wrap:wrap;margin-top:30px}
+.hero .prod{position:relative;right:auto;top:auto;width:100%;max-width:440px;margin:30px auto 0}
+.hero .strand{position:relative!important;left:-30%!important;top:auto!important;width:160%!important;margin-top:-70px}
+.hero .tag{position:static;display:inline-block;margin:10px 22px 0}
+.tick{height:56px;font-size:20px;gap:22px;padding:0 22px}
+.sec{padding:80px 22px}
+.h2{font-size:46px}
+.lead{font-size:17px}
+.sec>div[style*="space-between"]{flex-direction:column;align-items:flex-start!important;gap:16px}
+.expand{grid-template-columns:1fr;gap:40px}
+.expand>div:first-child>div[style*="display:flex"]{flex-direction:column;gap:18px!important}
+.expand .vis{height:440px}
+.expand .vis img.a{height:440px;right:12%}
+.expand .vis img.b{width:300px;left:-30px;top:170px}
+.cap{font-size:10px}
+.expand .vis .cap:nth-of-type(1){top:16px!important}.expand .vis .cap:nth-of-type(2){top:410px!important}
+.states{grid-template-columns:1fr;margin-top:40px}
+.st{border-right:0;border-bottom:1px solid var(--line);padding:30px 0}
+.st svg{width:100%;height:auto;margin:20px 0}
+.st b{font-size:36px}
+.form{grid-template-columns:1fr;margin-top:40px}
+.card .img{height:340px}.card .img img{height:320px}
+.card .body{grid-template-columns:1fr;padding:28px 24px 30px}
+.card h3{font-size:32px;white-space:normal}
+.ptabs{flex-wrap:wrap}
+.ingr{grid-template-columns:1fr}
+.ingr div{padding:18px 0 0}
+.close{grid-template-columns:1fr;margin-top:40px}
+.ph{height:440px}
+.close .ph:nth-child(1) img{left:-60px!important;top:80px!important;width:620px!important}
+.close .ph:nth-child(2) img{height:520px!important;top:-20px!important}
+.italy{padding:90px 22px 110px}
+.italy .big{font-size:104px}
+.italy ul{grid-template-columns:1fr;margin-top:40px}
+.italy li{padding:20px 0 0;font-size:17px}
+.italy .strand{width:420px;right:-140px;top:40px}
+.how{grid-template-columns:1fr;margin-top:40px}
+.how div{padding:20px 0;border-bottom:1px solid var(--line);display:flex;gap:22px;align-items:baseline}
+.how .n{font-size:52px;flex:none;width:34px}
+.how p{margin-top:0}
+.final{margin:0 14px 60px;padding:60px 24px;border-radius:26px}
+.final h2{font-size:52px}
+.final .row{flex-direction:column;align-items:flex-start}
+.final .btn{height:auto!important;min-height:52px;padding:12px 20px;white-space:normal;font-size:14px}
+.final .strand{width:420px;right:-120px;bottom:-40px}
+footer{flex-direction:column;align-items:flex-start;gap:22px;padding:40px 22px}
+footer ul{flex-wrap:wrap;gap:16px 22px}
+}
+</style><script>(function(){function f(){var w=innerWidth;document.documentElement.style.zoom=(w>=900&&w<1440)?(w/1440):''}f();addEventListener('resize',f)})()</script></head><body>
+
+<nav>
+ <img src="img/wordmark.svg" style="height:30px">
+ <ul><li>PRODUCTS</li><li>WHY MINSY</li><li>OUR STORY</li><li>FLOSS GUIDE</li></ul>
+ <span class="btn dark" style="height:46px;padding:0 22px">Shop on Amazon <span class="arrow"></span></span>
+</nav>
+
+<section class="bh">
+ <span class="cap2 serif" style="left:80px">Dental-Hygienist-Designed.</span>
+ <span class="cap2 serif" style="right:80px;text-align:right"><em>Inspired by Clinical Practice.</em></span>
+ <img class="wm" src="img/wordmark.svg">
+ <div class="rule"></div>
+ <div class="row">
+  <div><div class="k">PRODUCTS</div><div class="v serif">MINSY Expanding Floss</div></div>
+  <div><div class="k">&nbsp;</div><div class="v serif" style="font-size:24px;margin-top:14px"><span class="dot" style="display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--flu);margin-right:8px"></span>Fluoride<span style="display:inline-block;width:26px"></span><span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--nha);margin-right:8px"></span>Nano-Hydroxyapatite</div></div>
+  <div><div class="k">&nbsp;</div><div class="v serif" style="font-size:24px;margin-top:14px;color:#A9A39A">Floss Pick<span class="soon">COMING SOON</span></div></div>
+ </div>
+ <div class="cta2"><span class="btn dark">Shop on Amazon <span class="arrow"></span></span><span class="btn line">OUR STORY</span></div>
+ <div class="q"></div>
+ <img class="msym" src="img/sym_black.svg">
+</section>
+
+<section class="hero prodintro">
+ <div class="txt">
+  <div class="eye">MINSY Expanding Floss</div>
+  <h1 class="serif">Made to Expand<br>with <em>Friction.</em></h1>
+  <div class="cta"><span class="btn dark">Shop on Amazon <span class="arrow"></span></span><span class="btn line">Choose your formula</span></div>
+ </div>
+ <img class="prod" src="img/containers.png">
+ <img class="strand" src="img/strand2.png" style="top:560px;width:1640px;left:-100px;transform:rotate(-6deg)">
+ <span class="tag" style="left:80px;top:790px">Actual MINSY Floss · photo</span>
+</section>
+
+<div class="tick serif">
+ <span>Dental-Hygienist-Designed</span><i></i><span><em>Inspired by Clinical Practice</em></span><i></i><span>Made in Italy</span><i></i><span><em>Polyester multifilament</em></span><i></i><span>Two ingredient options</span><i></i><span><em>One strand</em></span>
+</div>
+
+<section class="sec expand">
+ <div>
+  <div class="eye">Expands with Friction</div>
+  <h2 class="h2 serif" style="margin-top:26px">One strand.<br>Hundreds of<br><em style="color:var(--or)">filaments.</em></h2>
+  <p class="lead" style="margin-top:34px">Multiple polyester filaments, twisted together, open as they pass between teeth.</p>
+  <div style="display:flex;gap:40px;margin-top:46px;border-top:1px solid var(--line);padding-top:26px">
+   <div><div class="eye" style="color:var(--ink)">01</div><p style="font:600 16px/1.5 Manrope;margin-top:8px">Twisted &amp; Compact<br>at Rest</p></div>
+   <div><div class="eye" style="color:var(--ink)">02</div><p style="font:600 16px/1.5 Manrope;margin-top:8px">Opens as It Passes<br>Between Teeth</p></div>
+  </div>
+ </div>
+ <div class="vis">
+  <img class="a" src="img/afteruse.png">
+  <img class="b" src="img/curl2.png">
+  <span class="cap" style="right:0;top:120px">Actual floss, used section</span>
+  <span class="cap" style="left:0;top:600px">Actual MINSY Floss · photo</span>
+ </div>
+</section>
+
+<section class="sec" style="padding-top:40px">
+ <div style="display:flex;justify-content:space-between;align-items:flex-end">
+  <h2 class="h2 serif">Twisted. Open. <em style="color:var(--or)">Gathered.</em></h2>
+  <p class="note">Illustration enlarged for detail. Filament count not actual.</p>
+ </div>
+ <div class="states">
+  <div class="st"><div class="n">AT REST</div>
+   <svg width="380" height="150" viewBox="0 0 380 150"><g fill="none" stroke-linecap="round" stroke-width="7"><path d="M10 75 C60 45 90 105 140 75 S220 45 270 75 S340 105 370 75" stroke="#FF7930"/><path d="M10 75 C60 105 90 45 140 75 S220 105 270 75 S340 45 370 75" stroke="#fff"/><path d="M10 75 C60 45 90 105 140 75 S220 45 270 75 S340 105 370 75" stroke="#1D1C1A" stroke-width="1" opacity=".25"/></g></svg>
+   <b class="serif">Twisted &amp; Compact</b><p>At Rest</p></div>
+  <div class="st"><div class="n">IN USE</div>
+   <svg width="380" height="150" viewBox="0 0 380 150"><g fill="none" stroke-linecap="round" stroke-width="3"><path d="M10 75 C70 75 110 75 150 75 C190 30 230 30 270 75 C300 75 340 75 370 75" stroke="#FF7930"/><path d="M10 75 C70 75 110 75 150 75 C190 50 230 50 270 75 C300 75 340 75 370 75" stroke="#fff" stroke-width="4"/><path d="M10 75 C70 75 110 75 150 75 C190 75 230 75 270 75 C300 75 340 75 370 75" stroke="#FF7930"/><path d="M10 75 C70 75 110 75 150 75 C190 100 230 100 270 75 C300 75 340 75 370 75" stroke="#fff" stroke-width="4"/><path d="M10 75 C70 75 110 75 150 75 C190 120 230 120 270 75 C300 75 340 75 370 75" stroke="#FF7930"/></g></svg>
+   <b class="serif">Opens Between Teeth</b><p>In Use</p></div>
+  <div class="st" style="border-right:0"><div class="n">UNDER TENSION</div>
+   <svg width="380" height="150" viewBox="0 0 380 150"><g fill="none" stroke-linecap="round"><path d="M10 75 H370" stroke="#FF7930" stroke-width="9"/><path d="M10 73 H370" stroke="#fff" stroke-width="3"/><path d="M4 75 h-0" stroke="#1D1C1A"/></g><g stroke="#1D1C1A" stroke-width="2" fill="none"><path d="M40 40 l-24 35 l24 35"/><path d="M340 40 l24 35 l-24 35"/></g></svg>
+   <b class="serif">Gathers Back</b><p>Under Tension</p></div>
+ </div>
+</section>
+
+<section class="sec" style="padding-top:60px">
+ <div style="display:flex;justify-content:space-between;align-items:flex-end">
+  <div><div class="eye">Choose your formula</div><h2 class="h2 serif" style="margin-top:22px">Same expanding floss.<br><em style="color:var(--or)">Two ingredient options.</em></h2><div class="ptabs"><span class="on">EXPANDING FLOSS</span><span class="off">FLOSS PICK · COMING SOON</span></div></div>
+ </div>
+ <div class="form">
+  <div class="card"><div class="img"><img src="img/box_flu.jpg"></div>
+   <div class="body"><div><h3 class="serif"><span class="dot" style="background:var(--flu)"></span>Fluoride</h3><p>Formulated with Sodium Fluoride and Sodium Monofluorophosphate</p></div><span class="btn" style="background:var(--fluD);color:#fff">Shop on Amazon <span class="arrow"></span></span></div></div>
+  <div class="card"><div class="img"><img src="img/box_nha.jpg"></div>
+   <div class="body"><div><h3 class="serif"><span class="dot" style="background:var(--nha)"></span>Nano-Hydroxyapatite</h3><p>Formulated with Nano-Hydroxyapatite</p></div><span class="btn" style="background:var(--nha);color:#fff">Shop on Amazon <span class="arrow"></span></span></div></div>
+ </div>
+ <div style="margin-top:56px"><div class="eye" style="color:var(--ink)">Ingredients include:</div>
+  <div class="ingr">
+   <div><b>Microcrystalline Wax</b><span>Helps support smooth glide between teeth.</span></div>
+   <div><b>Xylitol</b><span>Adds a clean, lightly sweet finish to the flossing experience.</span></div>
+   <div><b>Baking Soda</b><span>A familiar oral-care ingredient included in the floss coating.</span></div>
+   <div><b>Sucralose</b><span></span></div>
+   <div><b>Mint + Watermelon Flavor</b><span>A fresh flavor designed to make daily flossing more enjoyable.</span></div>
+  </div></div>
+</section>
+
+<section class="sec" style="padding-top:40px">
+ <div style="display:flex;justify-content:space-between;align-items:flex-end">
+  <div><div class="eye">Product Experience</div><h2 class="h2 serif" style="margin-top:22px">See it <em style="color:var(--or)">up close.</em></h2></div>
+  <p class="lead" style="max-width:440px">A plush multi-filament feel for a fuller flossing experience.</p>
+ </div>
+ <div class="close">
+  <div class="ph"><img src="img/strand1.png" style="position:absolute;left:-120px;top:140px;width:980px;transform:rotate(-28deg)"><span class="lab">BI-COLOR FLOSS · White / Orange</span></div>
+  <div class="ph"><img src="img/afteruse.png" style="position:absolute;left:50%;top:-40px;height:900px;transform:translateX(-50%) rotate(14deg)"><span class="lab">AFTER USE · Filaments opened and visible</span></div>
+ </div>
+ <p class="note" style="margin-top:18px">Photos of actual floss, cropped and enlarged for detail.</p>
+</section>
+
+<section class="italy">
+ <img class="strand" src="img/strand2.png">
+  <h2 class="big serif" style="margin-top:20px">Made<br>in <em style="color:var(--or)">Italy.</em></h2>
+ <ul>
+  <li><small>01</small>Produced by a specialist Italian manufacturer.</li>
+  <li><small>02</small>Polyester multifilament.<br>Not nylon, not PTFE.</li>
+  <li><small>03</small>Test and certification documents available on request.</li>
+ </ul>
+ <p class="note" style="margin-top:30px">Actual MINSY Floss · photo</p>
+</section>
+
+<section class="sec" style="padding-top:120px">
+ <div style="display:flex;justify-content:space-between;align-items:flex-end">
+  <div><h2 class="h2 serif" style="margin-top:22px">How to <em style="color:var(--or)">Floss</em></h2></div>
+  <span class="btn line">FLOSS GUIDE <span class="arrow"></span></span>
+ </div>
+ <div class="how">
+  <div><span class="n serif">1</span><p>Use approximately 16-18 in / 40-45 cm of floss.</p></div>
+  <div><span class="n serif">2</span><p>Gently guide the floss between teeth.</p></div>
+  <div><span class="n serif">3</span><p>Curve the floss into a C-shape around each tooth.</p></div>
+  <div><span class="n serif">4</span><p>Gently clean beneath the gumline.</p></div>
+  <div><span class="n serif">5</span><p>Use a fresh section of floss for each tooth.</p></div>
+ </div>
+</section>
+
+<section class="final">
+ <img class="strand" src="img/strand1.png">
+ <div class="eye" style="color:#B8B3AA">MINSY Expanding Floss</div>
+ <h2 class="serif" style="margin-top:24px">Made to Expand<br>with <em style="color:var(--or)">Friction.</em></h2>
+ <div class="row"><span class="btn" style="background:var(--flu);color:#1D1C1A">Fluoride — Shop on Amazon <span class="arrow"></span></span><span class="btn" style="background:var(--nha);color:#fff">Nano-Hydroxyapatite — Shop on Amazon <span class="arrow"></span></span></div>
+</section>
+
+<footer>
+ <img src="img/wordmark.svg" style="height:24px">
+ <ul><li>PRODUCTS</li><li>WHY MINSY</li><li>OUR STORY</li><li>FLOSS GUIDE</li></ul>
+ <span class="note">byminsy.com</span>
+</footer>
+<div class="lsn" style="background:#E4E0D9;color:#6E6A63;font:400 12px/1.6 -apple-system,'Segoe UI','Noto Sans KR',sans-serif;text-align:center;padding:14px 20px;letter-spacing:0;text-transform:none">라우드소싱 공모 참여용 시안 샘플입니다. 실제 서비스가 아니며, 사진·로고 저작권은 의뢰자에게 있습니다.</div>
+</body></html>
